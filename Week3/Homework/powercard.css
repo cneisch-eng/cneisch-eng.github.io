@@ -1,0 +1,45 @@
+/*
+.redaction-70-regular {
+  font-family: "Redaction 70", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.redaction-70-bold {
+  font-family: "Redaction 70", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.redaction-70-regular-italic {
+  font-family: "Redaction 70", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+ */
+*{
+    color: navy;
+}
+
+
+.card div{
+    background-color: blanchedalmond;
+    width: 500px;
+    height: 750px;
+    padding: 36px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    font-family: "Redaction 70", sans-serif;
+    font-weight: 400px;
+    font-size: 20px;
+
+}
+
+.card div > img {
+    width: 100%;
+    height: 300px;
+}
+
+.card div:hover {
+    box-shadow: 8px 8px gold;
+}
