@@ -8,7 +8,6 @@ document.getElementById("clickEvent").addEventListener("click", function (event)
     if (answer == 1){
         let intValue = Math.floor((Math.random() * 3)) + 1;
         let userGuess = prompt("Great! lets play! 1 for rock, 2 for paper, 3 for scissors");
-        alert(intValue + " " + userGuess);
         if((intValue == 1 && userGuess == 2) || (intValue == 2 && userGuess == 3) || (intValue == 3 && userGuess == 1)) {
             alert("Ready? Rock, Paper Scissors!");
             alert("Shoot! you won! well played");
